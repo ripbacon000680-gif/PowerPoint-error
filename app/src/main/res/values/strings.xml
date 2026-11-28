@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">SlideGuard</string>
+    <string name="tab_presentations">Trình chiếu</string>
+    <string name="tab_diagnostics">Hệ thống</string>
+    <string name="action_open_pptx">Chọn file PowerPoint (.pptx)</string>
+    <string name="action_open_sample">Mở file .pptx mẫu</string>
+    <string name="action_start_slideshow">Trình chiếu toàn màn hình</string>
+    <string name="action_copy_report">Sao chép thông báo</string>
+    <string name="action_copy_all_reports">Sao chép tất cả</string>
+    <string name="msg_copied_clipboard">Đã sao chép thông báo lỗi vào bộ nhớ tạm</string>
+</resources>

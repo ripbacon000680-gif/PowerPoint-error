@@ -1,0 +1,6 @@
+{
+  "name": "SlideGuard",
+  "description": "Trình chiếu PowerPoint (.pptx) trực tiếp với hệ thống tự động phát hiện lỗi nghiêm trọng thời gian thực và sao chép báo cáo nhanh.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
